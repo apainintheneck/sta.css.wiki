@@ -71,3 +71,4 @@ The classic `<code>` tag has a custom grey background and font size.
 * `.txt-left` : Aligns text to the left which is usually the default.
 * `.txt-center` : Centers text.
 * `.txt-right` : Aligns text to the right.
+* `.txt-justify` : Spaces out text to take up all horizontal space on a line.
