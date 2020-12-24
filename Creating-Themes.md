@@ -2,7 +2,12 @@
 This page explains how to create themes using the config-sta.css file. The config-sta.css file allows you to modify many parts of the default sta.css theme using CSS variables. To change the theme you just need to add the config-sta.css file to the directory where the sta.css file currently sits.
 
 ## Table of Contents
-* [Body]()
+* [Body](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#body)
+* [Nav](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#nav)
+* [Media](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#media)
+* [Box](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#box)
+* [Button](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#button)
+* [Other](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#other)
 
 ## Body
 * `--body-bg-color` : Background color of the `.body` class.
@@ -11,6 +16,40 @@ This page explains how to create themes using the config-sta.css file. The confi
   * Corresponds to the `background-image` CSS property.
 * `--font-family` : Font family of the `.body` class.
   * Corresponds to the `font-family` CSS property.
-* `--font-color` : Font color of the `.body` class.
+* `--txt-color` : Text color of the `.body` class.
   * Corresponds to the `color` CSS property.
 
+## Nav
+* `--nav-txt-color` : Text color of the `.nav` class.
+  * Corresponds to the `color` CSS property.
+
+## Media
+* `--media-margin` : Top and bottom margin of the `.media` class.
+  * Corresponds to the `margin-top` and `margin-bottom` CSS properties.
+
+## Box
+* `--box-margin` : Top and bottom margin of the `.box` class.
+  * Corresponds to the `margin-top` and `margin-bottom` CSS properties.
+* `--box-padding` : Padding of the `.box` class.
+  * Corresponds to the `padding` CSS property.
+* `--box-bg-color` : Background color of the `.box` class.
+  * Corresponds to the `background-color` CSS property.
+
+## Code
+* `--code-bg-color` : Background color of the `.code` class.
+  * Corresponds to the `background-color` CSS property.
+* `--code-txt-color` : Text color of the `.code` class.
+  * Corresponds to the `color` CSS property.
+
+## Button
+* `--btn-bg-color` : Background color of the `.btn` class.
+  * Corresponds to the `background-color` CSS property.
+* `--btn-txt-color` : Text color of the `.btn` class.
+  * Corresponds to the `color` CSS property.
+
+## Other
+This includes all variables that effect multiple classes.
+* `--nf-bg-color` : Background color of the `.nav` and `.footer` classes.
+  * Corresponds to the `background-color` CSS property.
+* `--border-radius` : Rounded corners of the `.box`, `.media`, `.nav`, and `.footer` classes.
+  * Corresponds to the `border-radius` CSS property.
