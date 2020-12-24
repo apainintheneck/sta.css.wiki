@@ -34,6 +34,7 @@ Width classes are used with the `.box` and `.media` class containers.
 * `.w4` : Sets the max-width to 700px.  
 * `.w5` : Sets the max-width to 775px.  
 * `.wfull` : Sets the max-width to 100%.  
+* `.wmax` : Sets the width to 100%.
 
 ## Boxes
 A basic padded container for text and media.  
