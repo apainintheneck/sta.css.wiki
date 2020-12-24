@@ -1,5 +1,7 @@
 # Creating Themes
-This page explains how to create themes using the config-sta.css file. The config-sta.css file allows you to modify many parts of the default sta.css theme using CSS variables. To change the theme you just need to add the config-sta.css file to the directory where the sta.css file currently sits.
+This page explains how to create themes using the `config-sta.css` file. The `config-sta.css` file allows you to modify many parts of the default sta.css theme using CSS variables. To change the theme you just need to add the `config-sta.css` file to the directory where the `sta.css` file currently sits.  
+
+A template `config-sta.css` file can be downloaded [here](https://apainintheneck.github.io/sta.css/themes/template/config-sta.css).
 
 ## Table of Contents
 * [Body](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#body)
