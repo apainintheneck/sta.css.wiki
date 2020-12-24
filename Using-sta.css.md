@@ -12,6 +12,7 @@ To see these classes in action take a look at the [basics page](https://apainint
 * [Code](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#code)
 * [Buttons](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#buttons)
 * [Footer](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#footer)  
+* [Alignment](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#alignment)  
 
 ## Body
 * `.body` : Controls the background(color and image), centers child elements, and controls the default font and text color.
@@ -65,3 +66,8 @@ The classic `<code>` tag has a custom grey background and font size.
 ## Footer
 * `.footer` : Creates a footer that matches the nav bar in background color and width.
   * Added to the `<footer>` tag.
+
+## Alignment
+* `.txt-left` : Aligns text to the left which is usually the default.
+* `.txt-center` : Centers text.
+* `.txt-right` : Aligns text to the right.
