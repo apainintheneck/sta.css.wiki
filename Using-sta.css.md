@@ -46,8 +46,8 @@ A basic padded container for text and media.
 * `.box.clear` : Removes the shadow border and makes the background clear.  
 
 ## Media
-* `.media` : A basic unpadded container for media like `<img>`, `<video>`, and `<iframe>` tags.
-  * Added to a `<div>` tag. 
+* `.media` : A basic unpadded container for all types of media.
+  * Added to `<img>`, `<video>`, and `<iframe>` tags. 
 
 ## Code
 The classic `<code>` tag has a custom grey background and font size.
