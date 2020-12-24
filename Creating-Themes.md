@@ -34,6 +34,12 @@ This page explains how to create themes using the config-sta.css file. The confi
   * Corresponds to the `padding` CSS property.
 * `--box-bg-color` : Background color of the `.box` class.
   * Corresponds to the `background-color` CSS property.
+* `--box-title-align` : Text alignment of child `<h1>` and `<h2>` tags of the `.box` class.
+  * Corresponds to the `text-align` CSS property.
+* `--box-txt-color` : Text color of the `.box` class.
+  * Corresponds to the `color` CSS property.
+* `--clrbox-txt-color` : Text color of the `.box.clear` class.
+  * Corresponds to the `color` CSS property.
 
 ## Code
 * `--code-bg-color` : Background color of the `.code` class.
