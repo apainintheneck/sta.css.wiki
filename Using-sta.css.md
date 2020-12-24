@@ -1,5 +1,5 @@
 # Using sta.css
-This page will walk you through all the builtin classes in the sta.css framework. It will explain when, how, and why they should be used.  
+This page explains how all the builtin classes in the sta.css framework should be used.  
 
 To see these classes in action take a look at the [basics page](https://apainintheneck.github.io/sta.css/basics.html) on the project website.
 
