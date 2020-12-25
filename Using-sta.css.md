@@ -4,8 +4,8 @@ This page explains how all the builtin classes in the `sta.css` framework should
 To see these classes in action take a look at the [basics page](https://apainintheneck.github.io/sta.css/basics.html) on the project website.
 
 ## Table of Contents
-* [Header](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#header)
 * [Body](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#body)
+* [Header](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#header)
 * [Nav](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#nav)
 * [Width](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#width)
 * [Boxes](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#boxes)
@@ -15,13 +15,13 @@ To see these classes in action take a look at the [basics page](https://apainint
 * [Footer](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#footer)  
 * [Alignment](https://github.com/apainintheneck/sta.css/wiki/Using-sta.css#alignment)  
 
-## Header
-* `.header` : Controls the font size, margin, and color of the header.
-  * Added to the `<header>` tag.
-
 ## Body
 * `.body` : Controls the background(color and image), centers child elements, and controls the default font and text color.
   * Added to the `<body>` tag.
+
+## Header
+* `.header` : Controls the font size, margin, and color of the header.
+  * Added to the `<header>` tag.
 
 ## Nav
 * `.nav` : Creates a nav bar with evenly spaced links or `<a>` tags.  
