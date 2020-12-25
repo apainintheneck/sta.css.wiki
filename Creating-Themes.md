@@ -10,6 +10,7 @@ A template `config-sta.css` file can be downloaded [here](https://apainintheneck
 * [Media](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#media)
 * [Box](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#box)
 * [Button](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#button)
+* [Width](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#width)
 * [Other](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#other)
 
 ## Body
@@ -43,6 +44,7 @@ A template `config-sta.css` file can be downloaded [here](https://apainintheneck
   * Corresponds to the `background-color` CSS property.
 * `--box-title-align` : Text alignment of child `<h1>` and `<h2>` tags of the `.box` class.
   * Corresponds to the `text-align` CSS property.
+  * Center aligned by default.
 * `--box-txt-color` : Text color of the `.box` class.
   * Corresponds to the `color` CSS property.
 * `--clrbox-txt-color` : Text color of the `.box.clear` class.
@@ -60,9 +62,18 @@ A template `config-sta.css` file can be downloaded [here](https://apainintheneck
 * `--btn-txt-color` : Text color of the `.btn` class.
   * Corresponds to the `color` CSS property.
 
+## Width
+* `--width-floor` : Maximum width of the smallest width class(`.w0`).
+  * Corresponds to the `max-width` CSS property.
+* `--width-step` : Step between width classes.
+  * Corresponds to the `max-width` CSS property.
+  * For example: `.w2` = width-floor + (width-step * 2)
+
 ## Other
 This includes all variables that effect multiple classes.
 * `--nf-bg-color` : Background color of the `.nav` and `.footer` classes.
   * Corresponds to the `background-color` CSS property.
+* `--nf-width` : Maximum width of the `.nav` and `.footer` classes.
+  * Corresponds to the `max-width` CSS property.
 * `--border-radius` : Rounded corners of the `.box`, `.media`, `.nav`, and `.footer` classes.
   * Corresponds to the `border-radius` CSS property.
