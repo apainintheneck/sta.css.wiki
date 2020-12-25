@@ -5,6 +5,7 @@ A template `config-sta.css` file can be downloaded [here](https://apainintheneck
 
 ## Table of Contents
 * [Body](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#body)
+* [Header](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#header)
 * [Nav](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#nav)
 * [Media](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#media)
 * [Box](https://github.com/apainintheneck/sta.css/wiki/Creating-Themes#box)
@@ -19,6 +20,10 @@ A template `config-sta.css` file can be downloaded [here](https://apainintheneck
 * `--font-family` : Font family of the `.body` class.
   * Corresponds to the `font-family` CSS property.
 * `--txt-color` : Text color of the `.body` class.
+  * Corresponds to the `color` CSS property.
+
+## Header
+* `--header-txt-color` : Text color of the `.header` class.
   * Corresponds to the `color` CSS property.
 
 ## Nav
