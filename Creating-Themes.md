@@ -70,7 +70,7 @@ A template `config-sta.css` file can be downloaded [here](https://apainintheneck
   * For example: `.w2` = width-floor + (width-step * 2)
 
 ## Other
-This includes all variables that effect multiple classes.
+This includes all variables that affect multiple classes.
 * `--nf-bg-color` : Background color of the `.nav` and `.footer` classes.
   * Corresponds to the `background-color` CSS property.
 * `--nf-width` : Maximum width of the `.nav` and `.footer` classes.
